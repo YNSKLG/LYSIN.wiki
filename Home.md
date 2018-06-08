@@ -1,1 +1,2 @@
-Welcome to the LYSIN wiki!
+# LYSIN
+Dieses Wiki dient dazu, die Eigenschaften und Funktionen des Spiels zu erklären
