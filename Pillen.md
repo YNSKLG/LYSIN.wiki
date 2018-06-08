@@ -1,5 +1,5 @@
 # Pillen
-**Pillen** verleihen dem Spieler bestimmte kurzzeitige Fähigkeiten oder geben ihm Erfahrungspunkte, mit denen dauerhafte Fähigkeiten erworben werden können.
+**Pillen** verleihen dem Spieler bestimmte kurzzeitige Fähigkeiten oder können als Währung benutzt werden, zum erwerben dauerhafter Fähigkeiten.
 ## Farbgebung
 Je nach Farbe erfüllen die Pillen verschiedene Aufgaben:
 ### Weiß
