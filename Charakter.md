@@ -14,4 +14,4 @@ Maxi ist ein männlicher Charakter, mit der speziellen Fähigkeit, dass er zwei 
 
 (Name) ist ein (geschlecht) Charakter, welche/r die spezielle Fähigkeit hat, dass er/sie zwei meter höher springen kann wie die Standartcharakter.
 ### (Name)
-(Name) ist ein (geschlecht) Charakter, welche/r die spezielle Fähigkeit hat, 
+(Name) ist ein (geschlecht) Charakter, welche/r die spezielle Fähigkeit hat, dass er/sie doppelt so viele Leben hat wie die Standartcharakter. 
