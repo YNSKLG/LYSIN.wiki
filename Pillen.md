@@ -3,7 +3,7 @@
 ## Farbgebung
 Je nach Farbe erfüllen die Pillen verschiedene Aufgaben:
 ### Weiß
-Diese Pille wird als Währung für dauerhafte Upgrades des Spielers benutzt.
+Diese Pille wird als Währung für dauerhafte Upgrades des Spielers benutzt und zum freischalten verschiedene Charakter mit einzigartigartigen Fähigkeiten.
 Die weiße Pille kann auch in Form von kleinen, mittleren oder großen Packungen mit jeweils 10, 20 bzw 50 Pillen vorkommen.
 ### Rot
 Die rote Pille dient dazu, dem Spieler Lebenspunkte zurück zu geben. Eine Pille kann 25 von insgesamt 100 Lebenspunkten wiederherstellen.
