@@ -14,8 +14,6 @@ Durch die blaue Pille verdoppelt sich die Geschwindigkeit des Spielers
 ### Schwarz
 Die schwarze Pille bewirkt, dass der Spieler erblindet, wobei das Sichtfeld des Spielers stark eingeschränkt wird.
 ### Grau
-Diese Pille macht den Spieler den Spieler halb so schnell wie normal.
+Diese Pille lähmt den Spieler, wodurch er nurnoch halb so schnell wie normal laufen kann und nurnoch einen meter hoch springen kann.
 ### Dunkelrot
 Wenn diese Pille von dem Spieler aufgesamelt wird, bekommt der Spieler 25 Schaden.
-### Braun
-Durch das aufnehmen dieser Pille wird die Sprunghöhe des Spielers um zwei Meter verringert.
