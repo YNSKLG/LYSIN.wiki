@@ -10,3 +10,8 @@ Lysanda ist der weibliche Standartcharakter in dem Spiel. Sie hat keine besonder
 ### Maxi
 
 Maxi ist ein männlicher Charakter, mit der speziellen Fähigkeit, dass er zwei mal so schnell ist wie die Standartcharakter. 
+### (Name)
+
+(Name) ist ein (geschlecht) Charakter, welche/r die spezielle Fähigkeit hat, dass er/sie zwei meter höher springen kann wie die Standartcharakter.
+### (Name)
+(Name) ist ein (geschlecht) Charakter, welche/r die spezielle Fähigkeit hat, 
