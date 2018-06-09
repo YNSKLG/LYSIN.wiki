@@ -16,6 +16,6 @@ Christian ist ein männlicher Charakter, welcher die spezielle Fähigkeit hat, d
 ### Thomas
 
 Thomas ist ein männlicher Charakter, welcher die spezielle Fähigkeit hat, dass sie doppelt so viele Leben hat wie die Standartcharakter.
-### 
+### Ursula
 
-ist ein weiblicher Charakter, welche die spezielle Fähigkeit hat, dass bei ihr die negativen Effekte nur halb so lange wie bei den Standartcharaktern andauern.
+Ursula ist ein weiblicher Charakter, welche die spezielle Fähigkeit hat, dass bei ihr die negativen Effekte nur halb so lange wie bei den Standartcharaktern andauern.
