@@ -8,5 +8,5 @@ Die Taste D bewirkt, dass der Spieler nach rechts läuft.
 ### Leertaste 
 Mit der Leertaste kann der Spieler Springen.
 
-###Eigene Tastenbelegung
+### Eigene Tastenbelegung
 Die Tastenbelegung kann in den Einstellungen geädert werden.
