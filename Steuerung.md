@@ -1,6 +1,4 @@
 # Steuerung
-
-### Standart
 ### A
 Durch die Taste A läuft der Spieler nach links.
 ### D 
