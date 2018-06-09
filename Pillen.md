@@ -18,4 +18,4 @@ Diese Pille macht den Spieler den Spieler halb so schnell wie normal.
 ### Dunkelrot
 Wenn diese Pille von dem Spieler aufgesamelt wird, bekommt der Spieler 25 Schaden.
 ### Braun
-Durch das aufnehmen dieser Pille wird die Sprunghöhe des Spielers um zwai Meter verringert.
+Durch das aufnehmen dieser Pille wird die Sprunghöhe des Spielers um zwei Meter verringert.
