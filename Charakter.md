@@ -3,10 +3,10 @@
 ![Character 1](https://i.imgur.com/0QbvdFb.png)
 
 Lysander ist der männliche Standardcharakter in dem Spiel. Er hat keine speziellen Fähigkeiten.
-### Lysann
+### Mabel
 ![Character 2](https://i.imgur.com/7e0gQsP.png)
 
-Lysann ist der weibliche Standardcharakter in dem Spiel. Sie hat keine speziellen Fähigkeiten.
+Mabel ist der weibliche Standardcharakter in dem Spiel. Sie hat keine speziellen Fähigkeiten.
 ### Maxxi
 
 Maxxi ist ein männlicher Charakter, mit der speziellen Fähigkeit, dass er zwei mal so schnell ist wie die Standardcharakter. 
